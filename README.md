@@ -6,6 +6,11 @@
 
 ---
 
+
+<img width="1122" height="704" alt="image" src="https://github.com/user-attachments/assets/a03f7cde-1814-4297-9217-aa915f6e222a" />
+
+
+
 ## Features
 
 - **Zero-Config Bootstrapping** — Automatically installs missing dependencies (`yt-dlp[default]`, `rich`, `imageio-ffmpeg`) and creates a local `.kaset_venv` if your system Python is externally managed (PEP 668).
@@ -97,3 +102,4 @@ The script stores lightweight state files alongside `Kaset.py`:
 ## Disclaimer
 
 Use this tool only for content you have the right to download.
+
