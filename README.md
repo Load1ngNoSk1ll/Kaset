@@ -2,7 +2,7 @@
 
 > A self-contained, zero-setup Python CLI for downloading audio from YouTube and YouTube Music as tagged, cover-embedded MP3 files.
 
-**Kaset** (`v1.0.0`) handles dependency installation, FFmpeg discovery, daily `yt-dlp` updates, and fallback extraction strategies automatically—wrapped in a clean, colorful terminal UI powered by `rich`.
+**Kaset** (`v1.1.0`) handles dependency installation, FFmpeg discovery, daily `yt-dlp` updates, and fallback extraction strategies automatically—wrapped in a clean, colorful terminal UI powered by `rich`.
 
 ---
 
